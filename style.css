@@ -21,3 +21,48 @@ header{
     margin: 30px auto;
     padding: 0 20px;
 }
+.recipe-card{
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 10px;
+    margin-bottom: 30px;
+    overflow: hidden;
+}
+
+.recipe-card img{
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+}
+
+.recipe-content{
+    padding: 25px;
+}
+
+.recipe-content h2{
+    color: #d35400;
+    margin-bottom: 8px;
+}
+.prep-time{
+    color: #666;
+    font-size: 0.9rem;
+    margin-bottom: 20px;
+}
+.recipe-content h3{
+    margin-top: 15px;
+    margin-bottom: 10px;
+    border-bottom: 2px solid #f0e6d2;
+    padding-bottom: 5px;
+}
+
+li{
+    margin-bottom: 6px;
+}
+
+footer{
+    text-align: center;
+    padding: 20px;
+    background-color: #333;
+    color: white;
+    margin-top: 40px;
+}
